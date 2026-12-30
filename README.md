@@ -180,7 +180,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ## About NeatLabs™
 
-**NeatLabs™** is a Service-Disabled Veteran-Owned Small Business (SDVOSB) specializing in cybersecurity, AI platform development, and federal compliance consulting.
+**NeatLabs™** is a Veteran-Owned Small Business (VOSB) specializing in cybersecurity, AI platform development, and federal compliance consulting.
 
 MD Mirror is part of NeatLabs' security tooling portfolio, built to protect the AI supply chain from embedded threats hiding in plain text.
 
